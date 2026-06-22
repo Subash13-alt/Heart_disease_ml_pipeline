@@ -1,0 +1,12 @@
+# Heart Disease ML — Python Dependencies
+# Install with: pip install -r requirements.txt
+# Tested with Python 3.10+
+
+pandas==3.0.2
+numpy==2.4.4
+matplotlib==3.10.8
+seaborn==0.13.2
+scikit-learn==1.8.0
+notebook>=7.0.0
+jupyterlab>=4.0.0
+nbformat==5.10.4
